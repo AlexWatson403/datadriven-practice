@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/early_toad_1853), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-11-10 |
+| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-10 |
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-09-24 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-09-24 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-09-22 |
